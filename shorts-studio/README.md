@@ -6,6 +6,7 @@ Shorts verticales de alrededor de un minuto (dibujos 2D en un mundo 3D, three.js
 |---|---|
 | El Cartero que se Durmió en la Maratón Olímpica | `entrega/` |
 | Australia le Declaró la Guerra a los Emús... y Perdió | `entrega/emus/` |
+| La Ola de Melaza que Arrasó Boston | `entrega/melaza/` |
 
 Los vídeos están en 1080p; los másteres de 1440x2560 superan el límite de 100 MB por archivo de GitHub y se regeneran con los pasos de abajo.
 
