@@ -1,0 +1,91 @@
+TITLE: baile
+FCM: NON-DROP FRAME
+
+001  AX       V     C        00:00:00:00 00:00:04:11 00:00:00:00 00:00:04:11
+* FROM CLIP NAME: baile.mp4
+* COMMENT: gancho
+
+002  AX       V     C        00:00:04:11 00:00:05:28 00:00:04:11 00:00:05:28
+* FROM CLIP NAME: baile.mp4
+* COMMENT: noparar
+
+003  AX       V     C        00:00:05:28 00:00:08:01 00:00:05:28 00:00:08:01
+* FROM CLIP NAME: baile.mp4
+* COMMENT: estrasburgo
+
+004  AX       V     C        00:00:08:01 00:00:10:04 00:00:08:01 00:00:10:04
+* FROM CLIP NAME: baile.mp4
+* COMMENT: sinmusica
+
+005  AX       V     C        00:00:10:04 00:00:13:26 00:00:10:04 00:00:13:26
+* FROM CLIP NAME: baile.mp4
+* COMMENT: tododia
+
+006  AX       V     C        00:00:13:26 00:00:16:05 00:00:13:26 00:00:16:05
+* FROM CLIP NAME: baile.mp4
+* COMMENT: sigue
+
+007  AX       V     C        00:00:16:05 00:00:21:07 00:00:16:05 00:00:21:07
+* FROM CLIP NAME: baile.mp4
+* COMMENT: contagio
+
+008  AX       V     C        00:00:21:07 00:00:23:23 00:00:21:07 00:00:23:23
+* FROM CLIP NAME: baile.mp4
+* COMMENT: cuatrocientos
+
+009  AX       V     C        00:00:23:23 00:00:25:27 00:00:23:23 00:00:25:27
+* FROM CLIP NAME: baile.mp4
+* COMMENT: medicos
+
+010  AX       V     C        00:00:25:27 00:00:29:13 00:00:25:27 00:00:29:13
+* FROM CLIP NAME: baile.mp4
+* COMMENT: sangre
+
+011  AX       V     C        00:00:29:13 00:00:32:06 00:00:29:13 00:00:32:06
+* FROM CLIP NAME: baile.mp4
+* COMMENT: cura
+
+012  AX       V     C        00:00:32:06 00:00:34:09 00:00:32:06 00:00:34:09
+* FROM CLIP NAME: baile.mp4
+* COMMENT: salones
+
+013  AX       V     C        00:00:34:09 00:00:36:28 00:00:34:09 00:00:36:28
+* FROM CLIP NAME: baile.mp4
+* COMMENT: escenario
+
+014  AX       V     C        00:00:36:28 00:00:41:09 00:00:36:28 00:00:41:09
+* FROM CLIP NAME: baile.mp4
+* COMMENT: fatal
+
+015  AX       V     C        00:00:41:09 00:00:43:09 00:00:41:09 00:00:43:09
+* FROM CLIP NAME: baile.mp4
+* COMMENT: agotados
+
+016  AX       V     C        00:00:43:09 00:00:46:20 00:00:43:09 00:00:46:20
+* FROM CLIP NAME: baile.mp4
+* COMMENT: cambia
+
+017  AX       V     C        00:00:46:20 00:00:49:08 00:00:46:20 00:00:49:08
+* FROM CLIP NAME: baile.mp4
+* COMMENT: bodas
+
+018  AX       V     C        00:00:49:08 00:00:51:23 00:00:49:08 00:00:51:23
+* FROM CLIP NAME: baile.mp4
+* COMMENT: carros
+
+019  AX       V     C        00:00:51:23 00:00:53:18 00:00:51:23 00:00:53:18
+* FROM CLIP NAME: baile.mp4
+* COMMENT: santuario
+
+020  AX       V     C        00:00:53:18 00:00:56:04 00:00:53:18 00:00:56:04
+* FROM CLIP NAME: baile.mp4
+* COMMENT: paran
+
+021  AX       V     C        00:00:56:04 00:01:02:16 00:00:56:04 00:01:02:16
+* FROM CLIP NAME: baile.mp4
+* COMMENT: teoria
+
+022  AX       V     C        00:01:02:16 00:01:07:04 00:01:02:16 00:01:07:04
+* FROM CLIP NAME: baile.mp4
+* COMMENT: remate
+
